@@ -1,3 +1,59 @@
+/* Light Theme Setup */
+:root {
+  --color-primary: #cf8312 !important;
+  --color-primary-hover: #eab464 !important;
+  --color-primary-active: #eab464 !important;
+  --color-primary-alt: #a7754d !important;
+  --color-accent: var(--color-primary) !important;
+  --color-body: #ffffff !important;
+  --color-box-body: #ffffff !important;
+  --color-nav-bg: #ffffff !important;
+  --color-active: #ffffff !important;
+  --color-input-background: #ffffff !important;
+  --color-menu: #ffffff !important;
+  --color-box-header: #ffffff !important;
+  --color-button: #ffffff !important;
+  --color-text-light: var(--zinc-700) !important;
+  --color-text-light-1: var(--zinc-600) !important;
+  --color-text-light-2: var(--zinc-500) !important;
+  --color-text-light-3: var(--zinc-400) !important;
+  --color-markup-code-block: #ffffff !important;
+  --color-code-bg: #ffffff !important;
+  --color-label-bg: #ffffff !important;
+}
+.tabs-with-labels .item.active{
+  border-bottom-style: solid !important;
+  border-bottom-width: 2px !important;
+  border-radius: 0px !important;
+  border-color: var(--color-text-dark) !important;
+  color: var(--color-text-dark) !important;
+  margin-bottom: -2px !important;
+  font-weight: 600 !important;
+}
+.ui.label{
+  border-style: solid !important;
+  border-color: var(--color-secondary) !important;
+  border-width: 1px !important;
+}
+.code-block{
+  border-style: solid !important;
+  border-color: var(--color-secondary) !important;
+  border-width: 1px !important;
+}
+.active .ui.label{
+  background: var(--border-label-bg) !important;
+}
+.button.primary{
+  background: var(--color-button) !important;
+  color: var(--color-text-dark) !important;
+  border-style: solid !important;
+  border-color: var(--color-primary) !important;
+  border-width: 1px !important;
+}
+.button.primary:hover{
+  border-color: var(--color-primary-hover) !important;
+}
+/* Dark Theme Setup */
 @media (prefers-color-scheme: dark) {
   :root {
     --color-primary: #eab464 !important;
