@@ -17,6 +17,7 @@
   --color-text-light-2: var(--zinc-500) !important;
   --color-text-light-3: var(--zinc-400) !important;
   --color-markup-code-block: #ffffff !important;
+  --color-code-bg: #ffffff !important;
   --color-label-bg: #ffffff !important;
 }
 .tabs-with-labels .item.active{

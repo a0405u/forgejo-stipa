@@ -17,6 +17,7 @@
   --color-text-light-2: var(--steel-300) !important;
   --color-text-light-3: var(--steel-400) !important;
   --color-markup-code-block: #000000 !important;
+  --color-code-bg: #000000 !important;
   --color-label-bg: #000000 !important;
 }
 .tabs-with-labels .item.active{
